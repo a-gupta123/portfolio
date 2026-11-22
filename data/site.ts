@@ -199,6 +199,16 @@ export const projects = [
     href: "https://github.com/a-gupta123/movie-recommender",
     demo: "https://a-gupta123.github.io/movie-recommender/",
   },
+  {
+    id: "late-to-class",
+    title: "Late to Class",
+    dates: "Nov 2026",
+    bullets: [
+      "Built a playable endless runner in Expo and React Native where a CMU student sprints to class across three lanes, dodging the 61A, the 61B, tour groups, and Scotty",
+      "The score climbs as the run speeds up, a collision ends it with a reason you missed class, and the best score plus the last five runs stay saved after the app closes",
+    ],
+    href: "https://github.com/a-gupta123/subwaysurfers",
+  },
 ] as const;
 
 export const skillCategories = [
