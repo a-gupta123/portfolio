@@ -99,6 +99,17 @@ export const projects = [
     demo: "https://deluge-ruby.vercel.app/?preset=pittsburgh",
   },
   {
+    id: "grokoptimization",
+    title: "Grok run review",
+    dates: "Nov 2026",
+    bullets: [
+      "Built a browser app that matches a Grok Bot transcript to a usage CSV, totals tokens in the run window, and compares two saved runs of the same task",
+      "Saved runs keep the token totals and steps in the browser and leave out the raw CSV, billing ids, and account identifiers",
+    ],
+    href: "https://github.com/a-gupta123/grokoptimization",
+    demo: "https://grokoptimization.vercel.app",
+  },
+  {
     id: "riseva",
     title: "Riseva (2nd Place in Carnegie Mellon Product Hackathon)",
     dates: "Feb 2026 — Mar 2026",
