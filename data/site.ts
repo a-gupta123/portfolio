@@ -101,10 +101,11 @@ export const projects = [
   {
     id: "grokoptimization",
     title: "Grok run review",
-    dates: "Nov 2026",
+    dates: "Nov 2026 — Dec 2026",
     bullets: [
-      "Built a browser app that matches a Grok Bot transcript to a usage CSV, totals tokens in the run window, and compares two saved runs of the same task",
-      "Saved runs keep the token totals and steps in the browser and leave out the raw CSV, billing ids, and account identifiers",
+      "Parses a Grok Bot transcript against a usage CSV, totals tokens inside the run window, and flags repeated lookups, failed fallbacks, and repeated status updates",
+      "The page posts each run to a server route that asks OpenAI for a tighter prompt; the API key stays on the server, and the request is clipped and stripped of account identifiers",
+      "Saved runs live in a browser database with token totals and steps, so two runs of the same task can be compared side by side",
     ],
     href: "https://github.com/a-gupta123/grokoptimization",
     demo: "https://grokoptimization.vercel.app",
